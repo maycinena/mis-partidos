@@ -995,6 +995,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401938070@mis-partidos
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:⚽ Granada vs Athletic Club
+DESCRIPTION:Copa del Rey\nHora por confirmar\nEstadio: Nuevo Estadio de Los
+  Cármenes (Granada\, Spain)\nhttps://www.espn.com/soccer/match/_/gameId/4
+ 01938070/athletic-club-granada
+LOCATION:Nuevo Estadio de Los Cármenes\, Granada\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401938070/athletic-club-gran
+ ada
+CATEGORIES:Copa del Rey
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401938083@mis-partidos
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:⚽ Real Ávila vs Real Madrid
+DESCRIPTION:Copa del Rey\nHora por confirmar\nEstadio: Municipal Adolfo Su
+ árez (Ávila\, Spain)\nhttps://www.espn.com/soccer/match/_/gameId/4019380
+ 83/real-madrid-real-avila
+LOCATION:Municipal Adolfo Suárez\, Ávila\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-a
+ vila
+CATEGORIES:Copa del Rey
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910117@mis-partidos
 DTSTAMP:20261204T000000Z
 DTSTART:20261217T000000Z
