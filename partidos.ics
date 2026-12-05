@@ -980,38 +980,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:espn-401938070@mis-partidos
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:⚽ Granada vs Athletic Club
-DESCRIPTION:Copa del Rey\nHora por confirmar\nEstadio: Nuevo Estadio de Los
-  Cármenes (Granada\, Spain)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/so
- ccer/match/_/gameId/401938070/athletic-club-granada
-LOCATION:Nuevo Estadio de Los Cármenes\, Granada\, Spain
-URL:https://www.espn.com/soccer/match/_/gameId/401938070/athletic-club-gran
- ada
-CATEGORIES:Copa del Rey
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401938083@mis-partidos
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:⚽ Real Ávila vs Real Madrid
-DESCRIPTION:Copa del Rey\nHora por confirmar\nEstadio: Municipal Adolfo Su
- árez (Ávila\, Spain)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/m
- atch/_/gameId/401938083/real-madrid-real-avila
-LOCATION:Municipal Adolfo Suárez\, Ávila\, Spain
-URL:https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-a
- vila
-CATEGORIES:Copa del Rey
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401910117@mis-partidos
 DTSTAMP:20261205T000000Z
 DTSTART:20261217T000000Z
@@ -1022,6 +990,38 @@ DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nTV (EE. UU.): ESPN\, MNMT\nht
 LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics
 CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401938070@mis-partidos
+DTSTAMP:20261205T000000Z
+DTSTART:20261217T200000Z
+DTEND:20261217T220000Z
+SUMMARY:⚽ Granada vs Athletic Club
+DESCRIPTION:Copa del Rey\nEstadio: Nuevo Estadio de Los Cármenes (Granada\
+ , Spain)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/
+ 401938070/athletic-club-granada
+LOCATION:Nuevo Estadio de Los Cármenes\, Granada\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401938070/athletic-club-gran
+ ada
+CATEGORIES:Copa del Rey
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401938083@mis-partidos
+DTSTAMP:20261205T000000Z
+DTSTART:20261217T200000Z
+DTEND:20261217T220000Z
+SUMMARY:⚽ Real Ávila vs Real Madrid
+DESCRIPTION:Copa del Rey\nEstadio: Municipal Adolfo Suárez (Ávila\, Spain
+ )\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/4019380
+ 83/real-madrid-real-avila
+LOCATION:Municipal Adolfo Suárez\, Ávila\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-a
+ vila
+CATEGORIES:Copa del Rey
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1215,34 +1215,34 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401882749@mis-partidos
+DTSTAMP:20261205T000000Z
+DTSTART:20270103T151500Z
+DTEND:20270103T171500Z
+SUMMARY:⚽ Real Madrid vs Getafe
+DESCRIPTION:LaLiga\nEstadio: Santiago Bernabéu (Madrid\, Spain)\nTV (EE. U
+ U.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401882749/getafe-re
+ al-madrid
+LOCATION:Santiago Bernabéu\, Madrid\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401882749/getafe-real-madrid
+CATEGORIES:LaLiga
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401882751@mis-partidos
 DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
 SUMMARY:⚽ Racing Santander vs Athletic Club
-DESCRIPTION:LaLiga\nHora por confirmar\nEstadio: El Sardineros (Santander\,
-  Spain)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/4
- 01882751/athletic-club-racing-santander
+DESCRIPTION:LaLiga\nEstadio: El Sardineros (Santander\, Spain)\nTV (EE. UU.
+ ): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401882751/athletic-cl
+ ub-racing-santander
 LOCATION:El Sardineros\, Santander\, Spain
 URL:https://www.espn.com/soccer/match/_/gameId/401882751/athletic-club-raci
  ng-santander
 CATEGORIES:LaLiga
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401882749@mis-partidos
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:⚽ Real Madrid vs Getafe
-DESCRIPTION:LaLiga\nHora por confirmar\nEstadio: Santiago Bernabéu (Madrid
- \, Spain)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId
- /401882749/getafe-real-madrid
-LOCATION:Santiago Bernabéu\, Madrid\, Spain
-URL:https://www.espn.com/soccer/match/_/gameId/401882749/getafe-real-madrid
-CATEGORIES:LaLiga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
