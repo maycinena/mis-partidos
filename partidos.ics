@@ -10,38 +10,6 @@ X-WR-TIMEZONE:America/Guatemala
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:espn-401882835@mis-partidos
-DTSTAMP:20261210T000000Z
-DTSTART:20261025T130000Z
-DTEND:20261025T150000Z
-SUMMARY:⚽ Athletic Club 4-0 Getafe
-DESCRIPTION:LaLiga\nResultado: FT\nEstadio: San Mamés (Bilbao\, Spain)\nTV
-  (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401882835/ge
- tafe-athletic-club
-LOCATION:San Mamés\, Bilbao\, Spain
-URL:https://www.espn.com/soccer/match/_/gameId/401882835/getafe-athletic-cl
- ub
-CATEGORIES:LaLiga
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401882832@mis-partidos
-DTSTAMP:20261210T000000Z
-DTSTART:20261025T200000Z
-DTEND:20261025T220000Z
-SUMMARY:⚽ Barcelona 1-2 Real Madrid
-DESCRIPTION:LaLiga\nResultado: FT\nEstadio: Spotify Camp Nou (Barcelona\, S
- pain)\nTV (EE. UU.): ABC\, ESPN Deportes\, ESPN+\nhttps://www.espn.com/soc
- cer/match/_/gameId/401882832/real-madrid-barcelona
-LOCATION:Spotify Camp Nou\, Barcelona\, Spain
-URL:https://www.espn.com/soccer/match/_/gameId/401882832/real-madrid-barcel
- ona
-CATEGORIES:LaLiga
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401909870@mis-partidos
 DTSTAMP:20261210T000000Z
 DTSTART:20261026T233000Z
