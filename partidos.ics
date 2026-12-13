@@ -832,10 +832,10 @@ UID:espn-401882774@mis-partidos
 DTSTAMP:20261213T000000Z
 DTSTART:20261213T151500Z
 DTEND:20261213T171500Z
-SUMMARY:⚽ Deportivo vs Athletic Club
-DESCRIPTION:LaLiga\nEstadio: Riazor (La Coruña\, Spain)\nTV (EE. UU.): ESP
- N Deportes\, ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401882774/a
- thletic-club-deportivo
+SUMMARY:⚽ Deportivo 1-1 Athletic Club
+DESCRIPTION:LaLiga\nResultado: FT\nEstadio: Riazor (La Coruña\, Spain)\nTV
+  (EE. UU.): ESPN Deportes\, ESPN+\nhttps://www.espn.com/soccer/match/_/gam
+ eId/401882774/athletic-club-deportivo
 LOCATION:Riazor\, La Coruña\, Spain
 URL:https://www.espn.com/soccer/match/_/gameId/401882774/athletic-club-depo
  rtivo
@@ -848,13 +848,12 @@ UID:espn-401882769@mis-partidos
 DTSTAMP:20261213T000000Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
-SUMMARY:⚽ Real Madrid vs Osasuna
+SUMMARY:⚽ Real Madrid 4-0 Osasuna (en vivo)
 DESCRIPTION:LaLiga\nEstadio: Santiago Bernabéu (Madrid\, Spain)\nTV (EE. U
  U.): ESPN Deportes\, ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401
- 882769/osasuna-real-madrid
+ 882769
 LOCATION:Santiago Bernabéu\, Madrid\, Spain
-URL:https://www.espn.com/soccer/match/_/gameId/401882769/osasuna-real-madri
- d
+URL:https://www.espn.com/soccer/match/_/gameId/401882769
 CATEGORIES:LaLiga
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -866,9 +865,9 @@ DTSTART:20261213T200000Z
 DTEND:20261213T223000Z
 SUMMARY:🏀 Boston Celtics @ Brooklyn Nets
 DESCRIPTION:NBA\nEstadio: Barclays Center (Brooklyn)\nTV (EE. UU.): DAZN (Y
- ES)\nhttps://www.espn.com/nba/game/_/gameId/401910098/celtics-nets
+ ES)\nhttps://www.espn.com/nba/boxscore/_/gameId/401910098
 LOCATION:Barclays Center\, Brooklyn
-URL:https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets
+URL:https://www.espn.com/nba/boxscore/_/gameId/401910098
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
