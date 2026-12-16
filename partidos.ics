@@ -1168,6 +1168,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401882739@mis-partidos
+DTSTAMP:20261216T000000Z
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:⚽ Real Madrid vs Levante
+DESCRIPTION:LaLiga\nEstadio: Santiago Bernabéu (Madrid\, Spain)\nTV (EE. U
+ U.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401882739/levante-r
+ eal-madrid
+LOCATION:Santiago Bernabéu\, Madrid\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401882739/levante-real-madri
+ d
+CATEGORIES:LaLiga
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910304@mis-partidos
 DTSTAMP:20261216T000000Z
 DTSTART:20270110T033000Z
@@ -1199,33 +1215,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882745@mis-partidos
 DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T173000Z
+DTEND:20270110T193000Z
 SUMMARY:⚽ Athletic Club vs Villarreal
-DESCRIPTION:LaLiga\nHora por confirmar\nEstadio: San Mamés (Bilbao\, Spain
- )\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/4018827
- 45/villarreal-athletic-club
+DESCRIPTION:LaLiga\nEstadio: San Mamés (Bilbao\, Spain)\nTV (EE. UU.): ESP
+ N+\nhttps://www.espn.com/soccer/match/_/gameId/401882745/villarreal-athlet
+ ic-club
 LOCATION:San Mamés\, Bilbao\, Spain
 URL:https://www.espn.com/soccer/match/_/gameId/401882745/villarreal-athleti
  c-club
 CATEGORIES:LaLiga
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401882739@mis-partidos
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:⚽ Real Madrid vs Levante
-DESCRIPTION:LaLiga\nHora por confirmar\nEstadio: Santiago Bernabéu (Madrid
- \, Spain)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId
- /401882739/levante-real-madrid
-LOCATION:Santiago Bernabéu\, Madrid\, Spain
-URL:https://www.espn.com/soccer/match/_/gameId/401882739/levante-real-madri
- d
-CATEGORIES:LaLiga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
