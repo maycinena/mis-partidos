@@ -779,10 +779,10 @@ UID:espn-401938070@mis-partidos
 DTSTAMP:20261217T000000Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
-SUMMARY:⚽ Granada vs Athletic Club
-DESCRIPTION:Copa del Rey\nEstadio: Nuevo Estadio de Los Cármenes (Granada\
- , Spain)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/
- 401938070/athletic-club-granada
+SUMMARY:⚽ Granada 0-6 Athletic Club
+DESCRIPTION:Copa del Rey\nResultado: FT\nEstadio: Nuevo Estadio de Los Cár
+ menes (Granada\, Spain)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/
+ match/_/gameId/401938070/athletic-club-granada
 LOCATION:Nuevo Estadio de Los Cármenes\, Granada\, Spain
 URL:https://www.espn.com/soccer/match/_/gameId/401938070/athletic-club-gran
  ada
@@ -795,10 +795,10 @@ UID:espn-401938083@mis-partidos
 DTSTAMP:20261217T000000Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
-SUMMARY:⚽ Real Ávila vs Real Madrid
-DESCRIPTION:Copa del Rey\nEstadio: Municipal Adolfo Suárez (Ávila\, Spain
- )\nTV (EE. UU.): ESPN Deportes\, ESPN+\nhttps://www.espn.com/soccer/match/
- _/gameId/401938083/real-madrid-real-avila
+SUMMARY:⚽ Real Ávila 1-3 Real Madrid
+DESCRIPTION:Copa del Rey\nResultado: FT\nEstadio: Municipal Adolfo Suárez 
+ (Ávila\, Spain)\nTV (EE. UU.): ESPN Deportes\, ESPN+\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401938083/real-madrid-real-avila
 LOCATION:Municipal Adolfo Suárez\, Ávila\, Spain
 URL:https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-a
  vila
@@ -811,13 +811,12 @@ UID:espn-401942454@mis-partidos
 DTSTAMP:20261217T000000Z
 DTSTART:20261217T210000Z
 DTEND:20261217T230000Z
-SUMMARY:⚽ Xelajú MC vs Municipal
+SUMMARY:⚽ Xelajú MC 0-0 Municipal (en vivo)
 DESCRIPTION:Liga Nacional de Guatemala\nEstadio: Estadio Mario Camposeco (Q
  uetzaltenango\, Guatemala)\nhttps://www.espn.com/soccer/match/_/gameId/401
- 942454/municipal-xelaju-mc
+ 942454
 LOCATION:Estadio Mario Camposeco\, Quetzaltenango\, Guatemala
-URL:https://www.espn.com/soccer/match/_/gameId/401942454/municipal-xelaju-m
- c
+URL:https://www.espn.com/soccer/match/_/gameId/401942454
 CATEGORIES:Liga Nacional de Guatemala
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
