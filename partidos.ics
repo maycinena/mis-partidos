@@ -828,8 +828,9 @@ DTSTAMP:20261218T000000Z
 DTSTART:20261219T003000Z
 DTEND:20261219T030000Z
 SUMMARY:🏀 Utah Jazz @ Boston Celtics
-DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nTV (EE. UU.): KJZZ-TV\, Jazz+
- \nhttps://www.espn.com/nba/game/_/gameId/401910136/jazz-celtics
+DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nTV (EE. UU.): NBA League Pass
+ \, KJZZ-TV\, Jazz+\nhttps://www.espn.com/nba/game/_/gameId/401910136/jazz-
+ celtics
 LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401910136/jazz-celtics
 CATEGORIES:NBA
@@ -875,8 +876,8 @@ DTSTAMP:20261218T000000Z
 DTSTART:20261221T010000Z
 DTEND:20261221T033000Z
 SUMMARY:🏀 Detroit Pistons @ Boston Celtics
-DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nhttps://www.espn.com/nba/game
- /_/gameId/401910156/pistons-celtics
+DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nTV (EE. UU.): NBA League Pass
+ \nhttps://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics
 LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics
 CATEGORIES:NBA
@@ -920,8 +921,9 @@ DTSTAMP:20261218T000000Z
 DTSTART:20261224T003000Z
 DTEND:20261224T030000Z
 SUMMARY:🏀 Portland Trail Blazers @ Boston Celtics
-DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nTV (EE. UU.): BlazerVision\nh
- ttps://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics
+DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nTV (EE. UU.): NBA League Pass
+ \, BlazerVision\nhttps://www.espn.com/nba/game/_/gameId/401910175/trail-bl
+ azers-celtics
 LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics
 CATEGORIES:NBA
@@ -976,8 +978,8 @@ DTSTAMP:20261218T000000Z
 DTSTART:20261231T010000Z
 DTEND:20261231T033000Z
 SUMMARY:🏀 Boston Celtics @ Chicago Bulls
-DESCRIPTION:NBA\nEstadio: United Center (Chicago)\nhttps://www.espn.com/nba
- /game/_/gameId/401910222/celtics-bulls
+DESCRIPTION:NBA\nEstadio: United Center (Chicago)\nTV (EE. UU.): NBA League
+  Pass\nhttps://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls
 LOCATION:United Center\, Chicago
 URL:https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls
 CATEGORIES:NBA
@@ -1072,6 +1074,38 @@ LOCATION:Mortgage Matchup Center\, Phoenix
 URL:https://www.espn.com/nba/game/_/gameId/401910262/celtics-suns
 CATEGORIES:NBA
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401945484@mis-partidos
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:⚽ Athletic Club vs Deportivo
+DESCRIPTION:Copa del Rey\nHora por confirmar\nEstadio: San Mamés (Bilbao\,
+  Spain)\nhttps://www.espn.com/soccer/match/_/gameId/401945484/deportivo-at
+ hletic-club
+LOCATION:San Mamés\, Bilbao\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401945484/deportivo-athletic
+ -club
+CATEGORIES:Copa del Rey
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401945482@mis-partidos
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:⚽ CE Europa vs Real Madrid
+DESCRIPTION:Copa del Rey\nHora por confirmar\nEstadio: Camp Municipal de Fu
+ tbol Nou Sardenya (Barcelona\, Spain)\nhttps://www.espn.com/soccer/match/_
+ /gameId/401945482/real-madrid-ce-europa
+LOCATION:Camp Municipal de Futbol Nou Sardenya\, Barcelona\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401945482/real-madrid-ce-eur
+ opa
+CATEGORIES:Copa del Rey
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
