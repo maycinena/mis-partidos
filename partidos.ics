@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Guatemala
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:espn-401909916@mis-partidos
-DTSTAMP:20261219T000000Z
-DTSTART:20261103T013000Z
-DTEND:20261103T040000Z
-SUMMARY:🏀 Boston Celtics 93 @ Houston Rockets 109
-DESCRIPTION:NBA\nResultado: Final\nEstadio: Toyota Center (Houston) (Housto
- n)\nTV (EE. UU.): NBA League Pass\nhttps://www.espn.com/nba/game/_/gameId/
- 401909916/celtics-rockets
-LOCATION:Toyota Center (Houston)\, Houston
-URL:https://www.espn.com/nba/game/_/gameId/401909916/celtics-rockets
-CATEGORIES:NBA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401915383@mis-partidos
 DTSTAMP:20261219T000000Z
 DTSTART:20261104T174500Z
