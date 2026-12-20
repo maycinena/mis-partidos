@@ -811,13 +811,11 @@ UID:espn-401882763@mis-partidos
 DTSTAMP:20261220T000000Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
-SUMMARY:⚽ Deportivo vs Real Madrid
+SUMMARY:⚽ Deportivo 0-3 Real Madrid (en vivo)
 DESCRIPTION:LaLiga\nEstadio: Riazor (La Coruña\, Spain)\nTV (EE. UU.): ESP
- N Deportes\, ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401882763/r
- eal-madrid-deportivo
+ N Deportes\, ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401882763
 LOCATION:Riazor\, La Coruña\, Spain
-URL:https://www.espn.com/soccer/match/_/gameId/401882763/real-madrid-deport
- ivo
+URL:https://www.espn.com/soccer/match/_/gameId/401882763
 CATEGORIES:LaLiga
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
