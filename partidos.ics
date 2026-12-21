@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Guatemala
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:espn-401909924@mis-partidos
-DTSTAMP:20261221T000000Z
-DTSTART:20261105T003000Z
-DTEND:20261105T030000Z
-SUMMARY:🏀 Milwaukee Bucks 102 @ Boston Celtics 109
-DESCRIPTION:NBA\nResultado: Final\nEstadio: TD Garden (Boston)\nTV (EE. UU.
- ): MyMi\, Bucks App\nhttps://www.espn.com/nba/game/_/gameId/401909924/buck
- s-celtics
-LOCATION:TD Garden\, Boston
-URL:https://www.espn.com/nba/game/_/gameId/401909924/bucks-celtics
-CATEGORIES:NBA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401909288@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20261107T000000Z
@@ -1286,6 +1271,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948719@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:⚽ Aurora FC vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948719/municipal-aurora-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401948719/municipal-aurora-f
+ c
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910402@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20270124T000000Z
@@ -1362,6 +1361,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948714@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:⚽ Municipal vs Comunicaciones
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948714/comunicaciones-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948714/comunicaciones-mun
+ icipal
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910430@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20270128T003000Z
@@ -1388,6 +1401,20 @@ LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401910446/suns-celtics
 CATEGORIES:NBA
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401948704@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:⚽ CD Guastatoya vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948704/municipal-cd-guastatoya
+URL:https://www.espn.com/soccer/match/_/gameId/401948704/municipal-cd-guast
+ atoya
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1510,6 +1537,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948701@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:⚽ Municipal vs Xelajú MC
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948701/xelaju-mc-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948701/xelaju-mc-municipa
+ l
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401882705@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270207
@@ -1554,6 +1595,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948696@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:⚽ CD Malacateco vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948696/municipal-cd-malacateco
+URL:https://www.espn.com/soccer/match/_/gameId/401948696/municipal-cd-malac
+ ateco
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910541@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20270211T003000Z
@@ -1579,6 +1634,20 @@ LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401910556/timberwolves-celtics
 CATEGORIES:NBA
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401948689@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:⚽ Municipal vs Deportivo San Pedro
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948689/deportivo-san-pedro-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948689/deportivo-san-pedr
+ o-municipal
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1641,6 +1710,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948682@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:⚽ Suchitepequez vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948682/municipal-suchitepequez
+URL:https://www.espn.com/soccer/match/_/gameId/401948682/municipal-suchitep
+ equez
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401882685@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270221
@@ -1673,6 +1756,20 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948679@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:⚽ Deportivo Mixco vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948679/municipal-deportivo-mixco
+URL:https://www.espn.com/soccer/match/_/gameId/401948679/municipal-deportiv
+ o-mixco
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910610@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20270227T003000Z
@@ -1684,6 +1781,20 @@ LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401910610/cavaliers-celtics
 CATEGORIES:NBA
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401948673@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:⚽ Municipal vs Antigua GFC
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948673/antigua-gfc-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948673/antigua-gfc-munici
+ pal
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1762,6 +1873,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948663@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:⚽ Cobán Imperial vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948663/municipal-coban-imperial
+URL:https://www.espn.com/soccer/match/_/gameId/401948663/municipal-coban-im
+ perial
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910675@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20270307T180000Z
@@ -1822,6 +1947,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948660@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:⚽ Municipal vs Marquense
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948660/marquense-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948660/marquense-municipa
+ l
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910706@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20270312T003000Z
@@ -1848,6 +1987,20 @@ LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401910713/thunder-celtics
 CATEGORIES:NBA
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401948653@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:⚽ Municipal vs Aurora FC
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948653/aurora-fc-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948653/aurora-fc-municipa
+ l
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1922,6 +2075,20 @@ LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401910759/magic-celtics
 CATEGORIES:NBA
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401948648@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:⚽ Comunicaciones vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948648/municipal-comunicaciones
+URL:https://www.espn.com/soccer/match/_/gameId/401948648/municipal-comunica
+ ciones
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2027,6 +2194,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948638@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:⚽ Municipal vs CD Guastatoya
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948638/cd-guastatoya-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948638/cd-guastatoya-muni
+ cipal
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910827@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20270328T000000Z
@@ -2127,6 +2308,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948637@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:⚽ Xelajú MC vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948637/municipal-xelaju-mc
+URL:https://www.espn.com/soccer/match/_/gameId/401948637/municipal-xelaju-m
+ c
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401893845@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20270331T181000Z
@@ -2195,6 +2390,20 @@ DESCRIPTION:MLB\nHora por confirmar\nEstadio: Fenway Park (Boston)\nTV (EE.
 LOCATION:Fenway Park\, Boston
 URL:https://www.espn.com/mlb/game/_/gameId/401893878/reds-red-sox
 CATEGORIES:MLB
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401948630@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:⚽ Municipal vs CD Malacateco
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948630/cd-malacateco-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948630/cd-malacateco-muni
+ cipal
+CATEGORIES:Liga Nacional de Guatemala
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2305,6 +2514,20 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948623@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:⚽ Deportivo San Pedro vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948623/municipal-deportivo-san-pedro
+URL:https://www.espn.com/soccer/match/_/gameId/401948623/municipal-deportiv
+ o-san-pedro
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910910@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART:20270407T230000Z
@@ -2344,6 +2567,20 @@ LOCATION:State Farm Arena\, Atlanta
 URL:https://www.espn.com/nba/game/_/gameId/401910923/celtics-hawks
 CATEGORIES:NBA
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401948616@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:⚽ Municipal vs Suchitepequez
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948616/suchitepequez-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948616/suchitepequez-muni
+ cipal
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2507,6 +2744,20 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401948613@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:⚽ Municipal vs Deportivo Mixco
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948613/deportivo-mixco-municipal
+URL:https://www.espn.com/soccer/match/_/gameId/401948613/deportivo-mixco-mu
+ nicipal
+CATEGORIES:Liga Nacional de Guatemala
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401894082@mis-partidos
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270417
@@ -2625,6 +2876,20 @@ DESCRIPTION:LaLiga\nHora por confirmar\nEstadio: Santiago Bernabéu (Madrid
 LOCATION:Santiago Bernabéu\, Madrid\, Spain
 URL:https://www.espn.com/soccer/match/_/gameId/401882600/elche-real-madrid
 CATEGORIES:LaLiga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401948607@mis-partidos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:⚽ Antigua GFC vs Municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401948607/municipal-antigua-gfc
+URL:https://www.espn.com/soccer/match/_/gameId/401948607/municipal-antigua-
+ gfc
+CATEGORIES:Liga Nacional de Guatemala
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
