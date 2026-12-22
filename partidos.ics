@@ -891,8 +891,8 @@ DTSTAMP:20261222T000000Z
 DTSTART:20261225T193000Z
 DTEND:20261225T220000Z
 SUMMARY:🏀 Miami Heat @ Boston Celtics
-DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nTV (EE. UU.): ABC\, ESPN\nhtt
- ps://www.espn.com/nba/game/_/gameId/401909098/heat-celtics
+DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nTV (EE. UU.): ABC\, ERADM\, E
+ SPN\nhttps://www.espn.com/nba/game/_/gameId/401909098/heat-celtics
 LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics
 CATEGORIES:NBA
@@ -971,21 +971,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:espn-401873157@mis-partidos
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:🏈 Denver Broncos @ New England Patriots
-DESCRIPTION:NFL · Flex Game: 1/2 or 1/3\nHora por confirmar\nEstadio: Gill
- ette Stadium (Foxborough\, USA)\nhttps://www.espn.com/nfl/game/_/gameId/40
- 1873157/broncos-patriots
-LOCATION:Gillette Stadium\, Foxborough\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots
-CATEGORIES:NFL
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401882749@mis-partidos
 DTSTAMP:20261222T000000Z
 DTSTART:20270103T151500Z
@@ -1013,6 +998,20 @@ LOCATION:El Sardineros\, Santander\, Spain
 URL:https://www.espn.com/soccer/match/_/gameId/401882751/athletic-club-raci
  ng-santander
 CATEGORIES:LaLiga
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873157@mis-partidos
+DTSTAMP:20261222T000000Z
+DTSTART:20270104T012000Z
+DTEND:20270104T045000Z
+SUMMARY:🏈 Denver Broncos @ New England Patriots
+DESCRIPTION:NFL\nEstadio: Gillette Stadium (Foxborough\, USA)\nTV (EE. UU.)
+ : NBC\nhttps://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots
+LOCATION:Gillette Stadium\, Foxborough\, USA
+URL:https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots
+CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
