@@ -813,9 +813,10 @@ UID:espn-401909098@mis-partidos
 DTSTAMP:20261225T000000Z
 DTSTART:20261225T193000Z
 DTEND:20261225T220000Z
-SUMMARY:🏀 Miami Heat @ Boston Celtics
-DESCRIPTION:NBA\nEstadio: TD Garden (Boston)\nTV (EE. UU.): ABC\, ERADM\, E
- SPN\nhttps://www.espn.com/nba/game/_/gameId/401909098/heat-celtics
+SUMMARY:🏀 Miami Heat 85 @ Boston Celtics 131
+DESCRIPTION:NBA\nResultado: Final\nEstadio: TD Garden (Boston)\nTV (EE. UU.
+ ): ABC\, ERADM\, ESPN\nhttps://www.espn.com/nba/game/_/gameId/401909098/he
+ at-celtics
 LOCATION:TD Garden\, Boston
 URL:https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics
 CATEGORIES:NBA
