@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Guatemala
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:espn-401909961@mis-partidos
-DTSTAMP:20261227T000000Z
-DTSTART:20261111T010000Z
-DTEND:20261111T033000Z
-SUMMARY:🏀 Boston Celtics 123 @ Philadelphia 76ers 101
-DESCRIPTION:NBA\nResultado: Final\nEstadio: Xfinity Mobile Arena (Philadelp
- hia)\nTV (EE. UU.): NBC\nhttps://www.espn.com/nba/game/_/gameId/401909961/
- celtics-76ers
-LOCATION:Xfinity Mobile Arena\, Philadelphia
-URL:https://www.espn.com/nba/game/_/gameId/401909961/celtics-76ers
-CATEGORIES:NBA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401909968@mis-partidos
 DTSTAMP:20261227T000000Z
 DTSTART:20261112T000000Z
