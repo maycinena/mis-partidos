@@ -1064,6 +1064,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401882730@mis-partidos
+DTSTAMP:20261229T000000Z
+DTSTART:20270116T200000Z
+DTEND:20270116T220000Z
+SUMMARY:⚽ Málaga vs Real Madrid
+DESCRIPTION:LaLiga\nEstadio: La Rosaleda (Malaga\, Spain)\nTV (EE. UU.): ES
+ PN+\nhttps://www.espn.com/soccer/match/_/gameId/401882730/real-madrid-mala
+ ga
+LOCATION:La Rosaleda\, Malaga\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401882730/real-madrid-malaga
+CATEGORIES:LaLiga
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401910352@mis-partidos
 DTSTAMP:20261229T000000Z
 DTSTART:20270117T000000Z
@@ -1080,32 +1095,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882732@mis-partidos
 DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTART:20270117T130000Z
+DTEND:20270117T150000Z
 SUMMARY:⚽ Getafe vs Athletic Club
-DESCRIPTION:LaLiga\nHora por confirmar\nEstadio: Estadio Coliseum (Getafe\,
-  Spain)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/4
- 01882732/athletic-club-getafe
+DESCRIPTION:LaLiga\nEstadio: Estadio Coliseum (Getafe\, Spain)\nTV (EE. UU.
+ ): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401882732/athletic-cl
+ ub-getafe
 LOCATION:Estadio Coliseum\, Getafe\, Spain
 URL:https://www.espn.com/soccer/match/_/gameId/401882732/athletic-club-geta
  fe
 CATEGORIES:LaLiga
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401882730@mis-partidos
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:⚽ Málaga vs Real Madrid
-DESCRIPTION:LaLiga\nHora por confirmar\nEstadio: La Rosaleda (Malaga\, Spai
- n)\nTV (EE. UU.): ESPN+\nhttps://www.espn.com/soccer/match/_/gameId/401882
- 730/real-madrid-malaga
-LOCATION:La Rosaleda\, Malaga\, Spain
-URL:https://www.espn.com/soccer/match/_/gameId/401882730/real-madrid-malaga
-CATEGORIES:LaLiga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
