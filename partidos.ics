@@ -1202,8 +1202,10 @@ DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:⚽ Municipal vs Comunicaciones
-DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
- n.com/soccer/match/_/gameId/401948714/comunicaciones-municipal
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nEstadio: Estadi
+ o El Trébol (Estadio Cementos Progreso\, Guatemala)\nhttps://www.espn.com
+ /soccer/match/_/gameId/401948714/comunicaciones-municipal
+LOCATION:Estadio El Trébol\, Estadio Cementos Progreso\, Guatemala
 URL:https://www.espn.com/soccer/match/_/gameId/401948714/comunicaciones-mun
  icipal
 CATEGORIES:Liga Nacional de Guatemala
@@ -1245,8 +1247,10 @@ DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:⚽ CD Guastatoya vs Municipal
-DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nhttps://www.esp
- n.com/soccer/match/_/gameId/401948704/municipal-cd-guastatoya
+DESCRIPTION:Liga Nacional de Guatemala\nHora por confirmar\nEstadio: Estadi
+ o David Cordón Hichos (Guastatoya\, Guatemala)\nhttps://www.espn.com/socc
+ er/match/_/gameId/401948704/municipal-cd-guastatoya
+LOCATION:Estadio David Cordón Hichos\, Guastatoya\, Guatemala
 URL:https://www.espn.com/soccer/match/_/gameId/401948704/municipal-cd-guast
  atoya
 CATEGORIES:Liga Nacional de Guatemala
